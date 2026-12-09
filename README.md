@@ -14,7 +14,7 @@ python3 -m http.server 8000
 
 ## 独立网址
 
-GitHub Pages 从 `main` 分支根目录发布，网址为 `https://2324912509.github.io/gaozihan-visual-design18071709823/`。网站标题为 `视觉平面设计师-高梓涵-18071709823`。
+GitHub Pages uses the repository's GitHub Actions workflow to publish the `main` branch, at `https://2324912509.github.io/gaozihan-visual-design18071709823/`. The page title is `视觉平面设计师-高梓涵-18071709823`.
 
 仓库需要公开，网站才能公开访问。更新 `main` 分支后，GitHub Pages 会自动重新发布。
 
