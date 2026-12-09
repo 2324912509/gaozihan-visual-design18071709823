@@ -14,8 +14,8 @@ python3 -m http.server 8000
 
 ## 独立网址
 
-仓库名建议使用 `visual-design-portfolio-gao-zihan-18071709823`，开启 GitHub Pages 的 GitHub Actions 发布后，会得到独立网址 `https://<你的 GitHub 用户名>.github.io/visual-design-portfolio-gao-zihan-18071709823/`。网站标题为 `视觉平面设计师-高梓涵-18071709823`。
+GitHub Pages 从 `main` 分支根目录发布，网址为 `https://2324912509.github.io/gaozihan-visual-design18071709823/`。网站标题为 `视觉平面设计师-高梓涵-18071709823`。
 
-仓库需要公开，网站才能公开访问。更新 `main` 分支后，GitHub Actions 会自动重新发布。
+仓库需要公开，网站才能公开访问。更新 `main` 分支后，GitHub Pages 会自动重新发布。
 
 页面图像为可公开访问的站点资源；网页隐藏常规下载和打印入口，但无法绝对阻止截图或通过浏览器开发工具获取页面资源。

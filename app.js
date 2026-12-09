@@ -17,7 +17,7 @@
       : [`page-${String(n).padStart(3, "0")}.webp`];
     imageNames.forEach((name, index) => {
       const image = document.createElement("img");
-      image.src = `assets/pages/${name}`;
+      image.src = name;
       image.alt = `作品集第 ${n} 页${imageNames.length > 1 ? `（${index + 1}/${imageNames.length}）` : ""}`;
       image.decoding = "async";
       image.loading = n < 3 ? "eager" : "lazy";
